@@ -1,0 +1,304 @@
+1. Introduction to the Web
+
+### Brief History of the Web
+The **World Wide Web (WWW)** was invented by Tim Berners-Lee in 1989. 
+Initially, it was designed as a way for researchers to share information. 
+Since then, it has evolved into a vast network of web pages that users 
+access via web browsers like Google Chrome, Mozilla Firefox, and Microsoft Edge.
+This class is designed for absolute beginners. We will cover the basics of web
+ development, focusing on how the web works, the structure of websites, and 
+ writing HTML to create simple web pages. The session will be interactive, 
+ with plenty of examples and tasks to reinforce learning.
+
+Class Breakdown:
+
+Hour 1: Introduction to Web Development
+
+1.1 What is Web Development?
+
+Explanation: Web development is the process of building websites and web applications.
+
+Example: Websites like Facebook, Google, and online stores are created using web development.
+
+1.2 How the Web Works
+
+Explanation: The internet is a network of computers connected globally. Websites
+ are stored on special computers called servers.
+
+Example: When you type www.google.com, your browser requests the website from a server,
+ and the server sends the webpage back.
+
+Real-world analogy: Think of the internet as a postal system. 
+You (browser) request a letter (webpage), and the post office (server) delivers it to you.
+
+
+
+Task 1:
+
+Discuss examples of websites students use daily and identify their frontend and backend parts.
+
+### How Websites Work
+A website is a collection of web pages hosted on a server. When a user types a URL into their browser,
+the browser requests the webpage from the server, and the server responds by sending the HTML, CSS, 
+and JavaScript files, which the browser then renders as a webpage.
+
+1.3 Frontend vs. Backend Development
+
+Frontend: What users see (HTML, CSS, JavaScript).
+
+Backend: What happens behind the scenes (databases, servers, APIs).
+
+Real-world example: A restaurant website (frontend: menu page, backend: ordering system).
+### The Three Core Web Technologies
+Every website is built using three core technologies:
+- **HTML (HyperText Markup Language)** – Defines the structure of a web page.
+- **CSS (Cascading Style Sheets)** – Controls the styling and layout of the page.
+- **JavaScript** – Adds interactivity and dynamic functionality to web pages.
+
+2. What is HTML?
+HTML stands for **HyperText Markup Language**. It is the foundation of every webpage, defining elements
+ such as headings, paragraphs, links, images, and more. HTML uses **tags** (elements) to structure content.
+### Key Characteristics of HTML:
+
+1. **Structure**: HTML provides the basic structure of a webpage, which is then enhanced and modified by
+ other technologies like CSS (Cascading Style Sheets) for layout and design, and JavaScript for 
+ interactivity.
+
+2. **Markup Language**: HTML is a markup language, meaning it uses tags to "mark up" the text 
+and other content on a webpage. These tags tell the web browser how to display the content.
+
+3. **Not a Programming Language**: Unlike programming languages, HTML does not have logic like loops or
+ conditions. It is purely used for structuring content.
+
+4. **Document Format**: HTML documents are text files that end with a `.html` extension. They are read
+ and interpreted by web browsers to render the content visually.
+
+5. **Web Standard**: HTML is maintained by the World Wide Web Consortium (W3C) and is the foundation for 
+creating web pages. The latest version, HTML5, introduced new elements and attributes to better support 
+multimedia and graphical content.
+
+In essence, HTML is the backbone of any webpage, enabling web developers to structure content in
+ a way that is accessible and readable by browsers and users.
+
+
+ benefits of separating HTML, css and JavaScript
+ https://reviewnprep.com/blog/the-benefits-of-separating-html-css-and-javascript-unleashing-the-power-of-web-development/
+ 
+
+ Take Home Task: Read and make notes on block level elements and inline elements.
+ These are the two main types of html elements.
+Block-Level Elements
+
+1. Block-level elements always start on a new line and take up the full width available, stretching out to 
+the left and right as far as it can. They create a "block" of content and can contain other block-level 
+elements or inline elements. takes entire width of the viewport.0C32ommon examples of block-level elements include typography/list/div tags:
+
+<div>: Defines a division or section in an HTML document.
+
+<p> Defines a paragraph.
+
+<h1> to <h6> Define HTML headings.
+
+<ul> and <ol> Define unordered and ordered lists, respectively.
+
+
+Example 
+<div>
+<h2>How Nigerians Survive Hardship<h2>
+<p>Even a blind man can see that the Nigerian economy is in shambles. This leaves one to wonder how Nigerians cope.</p>
+</div>
+
+IHere, <div> and <p> are block-level/flow elements. 
+They start on a new line and occupy the full width available.
+structure pages; group sections of content
+
+Video, audio, and form tags can also be considered block-level elements in HTML. break text flow and sit on their own row. 
+
+
+
+
+2. On the other hand, inline/phrasing elements do not start on a new line and only take up as
+ much width as necessary. They are primarily used for smaller pieces of content within block-level elements.
+Common examples of inline elements include text formatting, link and image tags
+
+<mark>: highlights important text.
+<i>: italicises text/word without any extra importance.
+<a>: Defines a hyperlink.
+<img>: Embeds an image.
+<small><strong><sub><sup>
+<a><b><br><dfn><em><i><img>
+
+They stay within the line, only take as muc space as necessary and create meaning without altering text layout/flow.They do not accept width and height, do not structure layout. 
+
+<a><abbr><acronym><b><bdo><big><br><button><cite><code><dfn><em><i><img><input><kbd><label><map><object><output><q><samp><script><select><small><span><strong><sub><sup><textarea><time><tt><var>
+
+further research- YouTube only allows embedding via <iframe>, not by <video> 
+
+
+research on html form validation
+Form structure
+Wrap controls in <form>.
+
+Include action and method when sending data to a server.
+
+Note: action is the URL that receives the form data, and method (usually post or get) tells the browser how to send it.
+
+GET puts form data in the URL (good for searches). POST sends data in the request body (good for sign-ups).
+
+
+Input types
+Modern HTML provides built-in validation by choosing appropriate types.
+
+type="email" - ensures valid email format.
+type="tel", type="url", type="number", type="date", etc.
+Use min, max, step, pattern, and required attributes as needed.
+
+- entering data in the format expected 
+- When you enter data, the browser (and the web server) will check to see that the data is in the correct format and within the constraints set by the application. Validation done in the browser is called client-side validation, while validation done on the server is called server-side validation.
+
+if correctly formatted, the application allows the data to be submitted to the server and (usually) saved in a database; if the information isn't correctly formatted, it gives the user an error message explaining what needs to be corrected, and lets them try again.
+
+HTML form validation is a type of client side validation. HTML form attributes can define which form controls are required and which format the user-entered data must be in to be valid.
+
+- getting the right data, in the right format
+- protecting users' data
+- protecting ourselves (website security)
+examples
+ min, max, and (step): Specifies the minimum and maximum values of numerical input types, and the increment, or step, for values, starting from the minimum.
+type: Specifies whether the data needs to be a number, an email address, or some other specific preset type.
+
+If the data entered in a form field follows all of the rules specified by the attributes applied to the field, it is considered valid. If not, it is considered invalid.
+
+
+
+CSS
+it controls how a website looks. without it, websites will look like unformatted documents
+selects html elements and apply styles to them.
+inline, internal and external CSS
+element, class and id collectors
+
+CSS stands for Cascading Style Sheets
+CSS describes how HTML elements are to be displayed on screen, paper, or in other media
+support display of html elements in a stressless way; time-saving; applies to layout of multiple webpages.
+CSS saves a lot of work. It can control the layout of multiple web pages all at once
+External stylesheets are stored in CSS files
+
+define styles for your web pages, including the design, layout and variations in display for different devices and screen sizes.
+The CSS definitions are normally saved in an external .css file.
+
+With an external stylesheet file, you can change the look of an entire website by changing just one file!
+CSS Syntax
+A CSS rule consists of a selector and a declaration (property/value) block:
+
+Simple selectors (select elements based on name, id, class)
+Combinator selectors (select elements based on a specific relationship between them)
+Pseudo-class selectors (select elements based on a certain state)
+Pseudo-elements selectors (select and style a part of an element)
+Attribute selectors (select elements based on an attribute or attribute value)
+
+Selector	Example	Example description
+#id	#firstname	Selects the element with id="firstname"
+.class	.intro	Selects all elements with class="intro"
+*	*	Selects all elements
+element	p	Selects all <p> elements
+element,element,..	div, p	Selects all <div> elements and all <p> elements
+
+
+w3schools
+Cascading Style Sheets (CSS) is used to format the layout of a webpage.
+
+With CSS, you can control the color, font, the size of text, the spacing between elements, how elements are positioned and laid out, what background images or background colors are to be used, different displays for different devices and screen sizes, and much more!
+
+The word cascading means that a style applied to a parent element will also apply to all children elements within the parent. So, if you set the color of the body text to "blue", all headings, paragraphs, and other text elements within the body will also get the same color (unless you specify something else)!
+
+CSS can be added to HTML documents in 3 ways:
+
+Inline - by using the style attribute inside HTML elements
+Internal - by using a <style> element in the <head> section
+External - by using a <link> element to link to an external CSS file
+The most common way to add CSS, is to keep the styles in external CSS files. 
+
+Inline CSS
+An inline CSS is used to apply a unique style to a single HTML element.
+
+An inline CSS uses the style attribute of an HTML element.
+
+The following example sets the text color of the <h1> element to blue, and the text color of the <p> element to red: eg <h1> <p>
+<h1 style="color:blue;">A Blue Heading</h1>
+<p style="color:red;">A red paragraph.</p>
+
+
+Internal CSS
+An internal CSS is used to define a style for a single HTML page.
+
+An internal CSS is defined in the <head> section of an HTML page, within a <style> element.
+
+
+The following example sets the text color of ALL the <h1> elements (on that page) to blue, and the text color of ALL the <p> elements to red. In addition, the page will be displayed with a "powderblue" background color: 
+<head>
+<style>
+body {background-color: powderblue;}
+h1   {color: blue;}
+p    {color: red;}
+</style>
+</head>
+
+External CSS
+An external style sheet is used to define the style for many HTML pages.
+
+To use an external style sheet, add a link to it in the <head> section of each HTML page:
+<link rel="stylesheet" href="styles.css">
+body {
+  background-color: powderblue;
+}
+h1 {
+  color: blue;
+}
+p {
+  color: red;
+}
+
+CSS Border
+The CSS border property defines a border around an HTML element.
+
+Tip: You can define a border for nearly all HTML elements.
+p {
+  border: 2px solid powderblue;
+}
+
+referencing external css - External style sheets can be referenced with a full URL or with a path relative to the current web page.
+<link rel="stylesheet" href="https://www.w3schools.com/html/styles.css">
+<link rel="stylesheet" href="/html/styles.css">
+
+CSS Padding
+The CSS padding property defines a padding (space) between the text and the border.
+p {
+  border: 2px solid powderblue;
+  padding: 30px;
+}
+
+CSS Margin
+The CSS margin property defines a margin (space) outside the border.
+p {
+  border: 2px solid powderblue;
+  margin: 50px;
+}
+
+summary
+Use the HTML style attribute for inline styling
+Use the HTML <style> element to define internal CSS
+Use the HTML <link> element to refer to an external CSS file
+Use the HTML <head> element to store <style> and <link> elements
+Use the CSS color property for text colors
+Use the CSS font-family property for text fonts
+Use the CSS font-size property for text sizes
+Use the CSS border property for borders
+Use the CSS padding property for space inside the border
+Use the CSS margin property for space outside the border
+
+
+
+CSS INSTRUCTOR NOTES
+
+
+
